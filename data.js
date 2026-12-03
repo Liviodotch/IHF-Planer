@@ -1,7 +1,7 @@
 const events=[];const topics=['Klima','Haustechnik / HLK','Energie','Lowtech','Bauphysik / Feuchte','Raumluft / Gesundheit','Umwelt / CO₂','Kreislauf','Sanierung','Allgemeiner Holzbau','Architektur','Statik / Spezialkonstruktion','Projektleitung'];const defaults=[5,5,5,5,4,5,4,3,4,2,1,0,0];const mins=s=>{let [h,m]=s.split(':').map(Number);return h*60+m};function add(day,room,end,raw){let rows=raw.trim().split('\n').map(x=>x.split('|'));rows.forEach(([t,title,tag='',speaker='',desc=''],i)=>events.push({id:events.length,day,room,s:mins(t),e:mins(rows[i+1]?.[0]||end),title,tags:tag?tag.split(',').map(Number):[],speaker,desc}));}
 add(2,'Tirol','21:00',`08:15|Empfang
 08:55|Begrüssung
-09:00|Gesundheitsrisiko Hitze|0,5|Andrea Nakoinz – Temperatur & Taktik
+09:00|Gesundheitsrisiko Hitze: Warum Klimaanpassung im Bauwesen überlebenswichtig ist|0,5|Andrea Nakoinz – Temperatur & Taktik
 09:30|Nachhaltige Quartiersentwicklung|0,6|Kees Christiaanse – ETH Zürich
 10:00|Kirschgärten – Holzhybridquartier|9|Wolfgang Bogner – Eckpfeiler
 10:30|Kaffeepause
@@ -86,7 +86,7 @@ add(3,'Brüssel','18:30',`10:30|Begrüssung
 12:40|Mittagspause
 14:00|Einführung
 14:10|Holzemissionen|5|Martin Ohlmeyer – Thünen-Institut
-14:35|VOC und Innenraumbelastungen|5,1|Ulrich Zißler – TH Rosenheim
+14:35|VOCs im Fokus: Erforschung der gesundheitlichen Auswirkungen von Holzemissionen und biologischen Innenraumbelastungen|5,1|Prof. Dr. Ulrich Zißler, Technische Hochschule Rosenheim (DE)
 15:00|VOC-Messverfahren|5,1|Waldemar Bothe – IQUH
 15:25|Diskussion
 15:50|Kaffeepause
